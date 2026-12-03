@@ -1,0 +1,10 @@
+{
+  "intro": "Vår öl finns bara på tapp, här hos oss. Den säljs inte på Systembolaget och vi tappar inte på flaska just nu.",
+  "varierande": "Utöver de fasta kranarna har vi alltid några öl som byter plats med säsong och lust. Fråga i baren vad som är på tapp i dag.",
+  "fasta": [
+    { "kran": 1, "namn": "Ölnamn kommer", "stil": "Ljus lager", "abv": "4,8", "beskrivning": "Platshållare. Kort beskrivning av smak och karaktär, en till två meningar." },
+    { "kran": 2, "namn": "Ölnamn kommer", "stil": "Pale ale", "abv": "5,4", "beskrivning": "Platshållare. Kort beskrivning av smak och karaktär, en till två meningar." },
+    { "kran": 3, "namn": "Ölnamn kommer", "stil": "Röd ale", "abv": "5,6", "beskrivning": "Platshållare. Kort beskrivning av smak och karaktär, en till två meningar." },
+    { "kran": 4, "namn": "Ölnamn kommer", "stil": "Porter", "abv": "6,2", "beskrivning": "Platshållare. Kort beskrivning av smak och karaktär, en till två meningar." }
+  ]
+}

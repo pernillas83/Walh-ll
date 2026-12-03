@@ -1,0 +1,106 @@
+# Sveltia CMS – Christopher redigerar här (walholl.se/admin)
+# TODO: fyll i repo när GitHub-repot och hostingen (t.ex. Cloudflare Pages/Netlify) är bestämda.
+backend:
+  name: github
+  repo: AGARE/walholl
+  branch: main
+
+media_folder: media
+public_folder: /media
+
+collections:
+  - name: sidan
+    label: Sidans innehåll
+    editor: { preview: false }
+    files:
+      - name: nyheter
+        label: Nyheter & på gång
+        file: content/nyheter.json
+        fields:
+          - name: inlagg
+            label: Inlägg
+            label_singular: inlägg
+            widget: list
+            summary: "{{fields.datum}} – {{fields.rubrik}}"
+            fields:
+              - { name: rubrik, label: Rubrik, widget: string }
+              - { name: datum, label: Datum, widget: datetime, time_format: false, format: "YYYY-MM-DD" }
+              - name: typ
+                label: Typ
+                widget: select
+                default: nyhet
+                options:
+                  - { label: Nyhet, value: nyhet }
+                  - { label: På gång, value: pagang }
+              - { name: text, label: Text, widget: text }
+              - { name: bild, label: Bild (valfri), widget: image, required: false }
+
+      - name: meny
+        label: Meny
+        file: content/meny.json
+        fields:
+          - { name: pdf, label: Meny som PDF, widget: file, hint: "Ladda upp menyn som PDF. Den blir nedladdningsbar på sidan." }
+          - { name: uppdaterad, label: Senast uppdaterad, widget: datetime, time_format: false, format: "YYYY-MM-DD" }
+          - name: avsnitt
+            label: Avsnitt
+            widget: list
+            summary: "{{fields.rubrik}}"
+            fields:
+              - { name: rubrik, label: Rubrik, widget: string }
+              - name: ratter
+                label: Rätter
+                widget: list
+                summary: "{{fields.namn}} – {{fields.pris}} kr"
+                fields:
+                  - { name: namn, label: Namn, widget: string }
+                  - { name: beskrivning, label: Beskrivning, widget: text, required: false }
+                  - { name: pris, label: Pris (kr), widget: string }
+
+      - name: ol
+        label: Öl på tapp
+        file: content/ol.json
+        fields:
+          - { name: intro, label: Inledning, widget: text }
+          - { name: varierande, label: Text om öl som varierar, widget: text }
+          - name: fasta
+            label: Fasta öl
+            widget: list
+            summary: "Kran {{fields.kran}}: {{fields.namn}}"
+            fields:
+              - { name: kran, label: Kran nr, widget: number, value_type: int }
+              - { name: namn, label: Namn, widget: string }
+              - { name: stil, label: Stil, widget: string }
+              - { name: abv, label: "Alkoholhalt (%)", widget: string }
+              - { name: beskrivning, label: Beskrivning, widget: text }
+
+      - name: kommande
+        label: Kommer snart
+        file: content/kommande.json
+        fields:
+          - { name: intro, label: Inledning, widget: string }
+          - name: punkter
+            label: Punkter
+            widget: list
+            fields:
+              - { name: rubrik, label: Rubrik, widget: string }
+              - { name: text, label: Text, widget: text }
+
+      - name: installningar
+        label: Kontakt & inställningar
+        file: content/installningar.json
+        fields:
+          - { name: platshallare, label: "Visa platshållarmärken (stäng av vid lansering)", widget: boolean, default: false }
+          - { name: telefon, label: Telefon, widget: string }
+          - { name: epost, label: E-post, widget: string }
+          - { name: adress, label: Adress, widget: string }
+          - { name: boka_url, label: Bokningslänk (Vendion), widget: string }
+          - name: oppettider
+            label: Öppettider
+            widget: list
+            fields:
+              - { name: dagar, label: Dagar, widget: string }
+              - { name: tider, label: Tider, widget: string }
+          - { name: hero_bild, label: Toppbild, widget: image, required: false }
+          - { name: hero_video, label: "Toppvideo (mp4, valfri)", widget: file, required: false }
+          - { name: om_rubrik, label: Rubrik om Walhöll, widget: string }
+          - { name: om_text, label: Text om Walhöll, widget: text }

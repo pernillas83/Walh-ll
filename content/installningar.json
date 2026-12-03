@@ -1,0 +1,17 @@
+{
+  "platshallare": true,
+  "telefon": "000-000 00 00",
+  "epost": "info@exempel.se",
+  "adress": "Gatuadress 1, 000 00 Ort",
+  "boka_url": "https://vendion.com/book/ANDRA-MIG",
+  "oppettider": [
+    { "dagar": "Mån–Tis", "tider": "Stängt" },
+    { "dagar": "Ons–Tors", "tider": "16–22" },
+    { "dagar": "Fre–Lör", "tider": "15–01" },
+    { "dagar": "Sön", "tider": "13–20" }
+  ],
+  "hero_bild": "",
+  "hero_video": "",
+  "om_rubrik": "Ölen bryggs här. Maten lagas bredvid.",
+  "om_text": "Walhöll är ett bryggeri med egen restaurang under samma tak. Du äter mitt i bryggeriet, med tankarna inom synhåll, och dricker ölen där den är gjord. Den här texten är en platshållare tills Christopher har skrivit sin egen."
+}

@@ -1,0 +1,18 @@
+{
+  "pdf": "media/meny.pdf",
+  "uppdaterad": "2026-12-03",
+  "avsnitt": [
+    { "rubrik": "Förrätter", "ratter": [
+      { "namn": "Rätt kommer", "beskrivning": "Platshållare för beskrivning av rätten.", "pris": "145" },
+      { "namn": "Rätt kommer", "beskrivning": "Platshållare för beskrivning av rätten.", "pris": "135" }
+    ]},
+    { "rubrik": "Varmrätter", "ratter": [
+      { "namn": "Rätt kommer", "beskrivning": "Platshållare för beskrivning av rätten.", "pris": "295" },
+      { "namn": "Rätt kommer", "beskrivning": "Platshållare för beskrivning av rätten.", "pris": "275" },
+      { "namn": "Rätt kommer", "beskrivning": "Platshållare för beskrivning av rätten.", "pris": "265" }
+    ]},
+    { "rubrik": "Efterrätter", "ratter": [
+      { "namn": "Rätt kommer", "beskrivning": "Platshållare för beskrivning av rätten.", "pris": "115" }
+    ]}
+  ]
+}
